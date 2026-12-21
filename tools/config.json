@@ -1,0 +1,33 @@
+{
+ "n": 3455,
+ "name": "Houseplants Bed Planner",
+ "function": "plans how many houseplants fit a bed from length, width, spacing and a reserve margin",
+ "palette": "#34d399",
+ "layout": "orbit",
+ "port": 34550,
+ "defaults": [
+  4.0,
+  1.2,
+  30.0,
+  5.0
+ ],
+ "result": [
+  53.33,
+  4.8,
+  50.67,
+  30.0
+ ],
+ "inputs": [
+  "Bed length (m)",
+  "Bed width (m)",
+  "Spacing (cm)",
+  "Reserve margin (%)"
+ ],
+ "outputs": [
+  "Plants that fit",
+  "Bed area (m2)",
+  "Plants after reserve",
+  "Effective spacing (cm)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M32 58 H88 L80 104 H40Z\" fill=\"#34d399\"/><path d=\"M60 58 #34d39960 40 48 30 34 28 #34d39936 44 46 54 60 58 M60 58 #34d39962 38 74 26 90 24 #34d39988 42 76 54 60 58\" fill=\"#4ade80\"/></svg>"
+}
